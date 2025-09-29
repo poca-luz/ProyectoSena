@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NO LIMITS</title>
+  <link rel="stylesheet" href="./css/entrenamiento.css">
+</head>
+<body>
+    <style>
+        body{
+     background-image : url("img/fondo3");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+    </style>
+   <!-- Partículas de fondo -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Navegación -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">NO LIMITS</div>
+      <ul class="nav-menu">
+        <li><a href="./principal.html">Principal</a></li>
+        <li><a href="./entrenamiento.html">Entrenamiento</a></li>
+        <li><a href="./alimentacion.html">Nutrición</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Formulario de datos personales -->
+    <div id="form-datos" class="formulario-datos">
+      <h2>¡Personaliza tu Entrenamiento!</h2>
+      <p style="margin-bottom: 2rem; font-size: 1.1rem; opacity: 0.9;">
+        Selecciona tus datos para obtener el plan perfecto para ti
+      </p>
+      
+      <div class="form-group">
+        <select id="sexo" required>
+          <option value="">👤 Selecciona tu género</option>
+          <option value="hombre">🚹 Hombre</option>
+          <option value="mujer">🚺 Mujer</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <select id="objetivo" required>
+          <option value="">🎯 ¿Cuál es tu objetivo?</option>
+          <option value="perder grasa">🔥 Perder grasa</option>
+          <option value="ganar masa muscular">💪 Ganar masa muscular</option>
+          <option value="mantenerse en forma">⚖️ Mantenerse en forma</option>
+        </select>
+      </div>
+
+      <button type="button" onclick="mostrarEntrenamiento()">
+        ¡Comenzar mi Transformación! 🚀
+      </button>
+    </div>
+
+    <!-- Loading -->
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Preparando tu plan personalizado...</p>
+    </div>
+
+    <!-- Contenido de entrenamientos -->
+    <div id="contenido-entrenamiento" class="contenido-entrenamiento">
+      
+      <!-- Hombre - Perder Grasa -->
+      <div class="bloque-entrenamiento oculto" id="hombre-perder grasa">
+        <h2>🔥 Entrenamiento QUEMAGRASA para Hombres</h2>
+
+        <h3>🎯 Tu Objetivo</h3>
+        <p>¡Perfecto! Has elegido el plan ideal para transformar tu cuerpo. Este entrenamiento está diseñado específicamente para hombres que quieren eliminar esa grasa corporal de una vez por todas y revelar un físico definido y atlético.</p>
+
+        <h3>⚡ Los Fundamentos del Éxito</h3>
+        <ul>
+          <li>Entrenamientos HIIT que queman grasa durante y después del ejercicio</li>
+          <li>Ejercicios de cuerpo completo para máxima eficiencia</li>
+          <li>Intervalos de alta intensidad que aceleran tu metabolismo</li>
+          <li>Rutinas que puedes hacer en cualquier lugar, sin excusas</li>
+        </ul>
+
+        <h3>🏃‍♂️ Tu Rutina Semanal Explosiva</h3>
+        <ul>
+          <li><strong>Lunes - Cardio HIIT:</strong>
+            <ul>
+              <li>Jumping jacks – 4 series de 30 segundos</li>
+              <img src="./img/Jumping jacks.jpg" alt="Ejercisio">
+              <li>Burpees – 3 series de 15 repeticiones</li>
+              <img src="./img/Burpees.jpg" alt="">
+              <li>Mountain climbers – 3 series de 30 segundos</li>
+              <li>Sprints en el sitio – 3 series de 20 segundos</li>
+            </ul>
+          </li>
+          <li><strong>Martes - Fuerza Funcional:</strong>
+            <ul>
+              <li>Flexiones – 3 series de 15</li>
+              <li>Sentadillas – 3 series de 20</li>
+              <li>Planchas – 3 series de 30 segundos</li>
+              <li>Elevación de rodillas – 3 series de 20</li>
+            </ul>
+          </li>
+          <li><strong>Miércoles - Cardio + Core:</strong>
+            <ul>
+              <li>Jump squats – 3 series de 15</li>
+              <li>Plancha con toques – 3 series de 20 segundos</li>
+              <li>Crunches – 3 series de 25</li>
+              <li>Burpees – 3 series de 12</li>
+            </ul>
+          </li>
+          <li><strong>Jueves - Recuperación Activa:</strong> Caminata de 30 minutos + estiramientos</li>
+          <li><strong>Viernes - Circuito Final:</strong> Combina todos los ejercicios anteriores</li>
+        </ul>
+
+        <h3>🥗 Alimentación para Quemar Grasa</h3>
+        <ul>
+          <li>Déficit calórico controlado (no extremo)</li>
+          <li>Proteína en cada comida para mantener el músculo</li>
+          <li>Carbohidratos complejos antes del entrenamiento</li>
+          <li>Mucha agua (mínimo 2.5 litros al día)</li>
+          <li>Elimina: azúcares procesados, frituras, alcohol</li>
+        </ul>
+
+        <h3>💡 Consejos de Campeón</h3>
+        <ul>
+          <li>Entrena en ayunas para maximizar la quema de grasa</li>
+          <li>Duerme 7-8 horas para optimizar la recuperación</li>
+          <li>Toma fotos de progreso cada semana</li>
+          <li>La consistencia vence a la perfección</li>
+        </ul>
+
+        <a href="https://www.youtube.com/watch?v=dWZ2DZZfk58" target="_blank" class="video-link">
+          Ver Rutina HIIT Completa
+        </a>
+      </div>
+
+      <!-- Hombre - Ganar Masa -->
+      <div class="bloque-entrenamiento oculto" id="hombre-ganar masa muscular">
+        <h2>💪 Plan MUSCLE BUILDER para Hombres</h2>
+
+        <h3>🎯 Tu Misión</h3>
+        <p>¡Excelente elección! Vas a construir el físico que siempre has soñado. Este plan está diseñado para maximizar el crecimiento muscular con ejercicios estratégicos y progresión constante.</p>
+
+        <h3>🏗️ Principios para Construir Músculo</h3>
+        <ul>
+          <li>Sobrecarga progresiva: cada semana debe ser más desafiante</li>
+          <li>Enfoque en ejercicios compuestos para máximo crecimiento</li>
+          <li>Descanso óptimo entre series (60-90 segundos)</li>
+          <li>Trabajo de cada grupo muscular 2 veces por semana</li>
+        </ul>
+
+        <h3>🏋️‍♂️ Tu Rutina de Construcción</h3>
+        <ul>
+          <li><strong>Lunes - Pecho y Tríceps:</strong>
+            <ul>
+              <li>Flexiones tradicionales – 4 series de 12</li>
+              <li>Flexiones diamante – 3 series de 10</li>
+              <li>Fondos en silla – 3 series de 12</li>
+              <li>Flexiones declinadas – 3 series de 10</li>
+            </ul>
+          </li>
+          <li><strong>Martes - Espalda y Bíceps:</strong>
+            <ul>
+              <li>Remo con mochila – 4 series de 12</li>
+              <li>Pull-ups (o isométricos) – 3 series al fallo</li>
+              <li>Curl de bíceps con toalla – 3 series de 12</li>
+              <li>Superman – 3 series de 15</li>
+            </ul>
+          </li>
+          <li><strong>Miércoles - Piernas:</strong>
+            <ul>
+              <li>Sentadillas profundas – 4 series de 15</li>
+              <li>Zancadas caminando – 3 series de 12 por pierna</li>
+              <li>Puente de glúteos – 3 series de 15</li>
+              <li>Elevación de talones – 4 series de 20</li>
+            </ul>
+          </li>
+          <li><strong>Jueves - Hombros y Abdomen:</strong>
+            <ul>
+              <li>Flexiones pike – 4 series de 10</li>
+              <li>Elevaciones laterales (botellas) – 3 series de 12</li>
+              <li>Plancha – 3 series de 45 segundos</li>
+              <li>Crunches – 3 series de 20</li>
+            </ul>
+          </li>
+          <li><strong>Viernes - Explosivo Full Body:</strong>
+            <ul>
+              <li>Burpees – 3 series de 15</li>
+              <li>Flexiones con salto – 3 series de 10</li>
+              <li>Squat jumps – 4 series de 12</li>
+              <li>Mountain climbers – 4 series de 30 segundos</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>🍖 Nutrición para Construir Músculo</h3>
+        <ul>
+          <li>Superávit calórico (300-500 calorías extra al día)</li>
+          <li>2 gramos de proteína por kg de peso corporal</li>
+          <li>Carbohidratos post-entreno para recuperación</li>
+          <li>Grasas saludables: aguacate, frutos secos, aceite de oliva</li>
+          <li>Come cada 3-4 horas para mantener el anabolismo</li>
+        </ul>
+
+        <a href="https://www.youtube.com/watch?v=U0bhE67HuDY" target="_blank" class="video-link">
+          Rutina Completa de Masa Muscular
+        </a>
+      </div>
+
+      <!-- Hombre - Mantenerse en Forma -->
+      <div class="bloque-entrenamiento oculto" id="hombre-mantenerse en forma">
+        <h2>⚖️ Plan EQUILIBRIO para Hombres</h2>
+
+        <h3>🎯 Tu Enfoque</h3>
+        <p>¡Perfecta elección! Este plan está diseñado para mantener tu forma física actual, mejorar tu salud general y disfrutar de un estilo de vida activo y balanceado.</p>
+
+        <h3>🌟 Principios del Equilibrio</h3>
+        <ul>
+          <li>Consistencia sobre intensidad extrema</li>
+          <li>Variedad para evitar el aburrimiento</li>
+          <li>Flexibilidad para adaptarse a tu horario</li>
+          <li>Enfoque en salud y bienestar general</li>
+        </ul>
+
+        <h3>🏃‍♂️ Tu Rutina Balanceada</h3>
+        <ul>
+          <li><strong>Lunes - Cardio Moderado:</strong>
+            <ul>
+              <li>Caminata rápida – 25 minutos</li>
+              <li>Plancha – 3 series de 45 segundos</li>
+              <li>Crunches – 3 series de 20</li>
+              <li>Estiramientos – 10 minutos</li>
+            </ul>
+          </li>
+          <li><strong>Miércoles - Fuerza General:</strong>
+            <ul>
+              <li>Flexiones – 3 series de 12</li>
+              <li>Sentadillas – 3 series de 15</li>
+              <li>Fondos en silla – 3 series de 10</li>
+              <li>Plancha lateral – 2 series de 30s cada lado</li>
+            </ul>
+          </li>
+          <li><strong>Viernes - Circuito Ligero:</strong>
+            <ul>
+              <li>Jumping jacks – 2 series de 30 segundos</li>
+              <li>Sentadillas – 2 series de 12</li>
+              <li>Flexiones – 2 series de 10</li>
+              <li>Mountain climbers – 2 series de 20 segundos</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>🍎 Alimentación Balanceada</h3>
+        <ul>
+          <li>Regla 80/20: 80% saludable, 20% flexible</li>
+          <li>Todos los grupos alimenticios incluidos</li>
+          <li>Hidratación constante</li>
+          <li>Porciones conscientes sin restricciones extremas</li>
+        </ul>
+      </div>
+
+      <!-- Mujer - Perder Grasa -->
+      <div class="bloque-entrenamiento oculto" id="mujer-perder grasa">
+        <h2>🔥 Plan QUEMAGRASA para Mujeres</h2>
+
+        <h3>🎯 Tu Transformación</h3>
+        <p>¡Increíble decisión! Este plan esta ajustado al ciclo menstrual para perdida de grasa y tonificacion</p>
+
+        <h3>💃 Principios Femeninos</h3>
+        <ul>
+          <li>Ejercicios que respetan tu fisiología femenina</li>
+          <li>Énfasis en core y zona glútea</li>
+          <li>Adaptación según tu ciclo menstrual</li>
+          <li>Combinación perfecta de cardio y tonificación</li>
+        </ul>
+
+        <h3>🏃‍♀️ Tu Rutina De Entrenamiento Segun Ciclo Menstrual</h3>
+        <ul>
+          <li><strong>🩸- Semana 1- Menstruacion (Dia 1-5) :</strong>
+            <p>OBJETIVO: mover el cuerpo sin exigir demasiado.</p>
+            <ul>
+              <li> DIA 1: yoga  estiramiento 30 min + caminata suave 20 min</li>
+
+              <li> DIA 2:tren superior ligero </li>
+              <p> descanso 60-90 seg entre ejercicios</p>
+                  <p> jalon al pecho o con banda: 3 series x 12-15 repeticiones</p>
+                   <p>Press banca con mancuernas (peso ligero): 3x12-15</p>
+                    <p>Remo con mancuernas 3 x 12</p>
+                     <p>Plancha: 3x20-30 segundos</p>
+                     
+              <li>DIA 3: Descanso activo</li>
+               <p> Caminata ligera 30 min o movilidad.</p>
+
+              <li>DIA 4: Tren inferior ligero</li>
+               <p>Descanso: 60 seg entre ejercicios.</p>
+               <p> Sentadilla sin peso o con poco peso: 3x12-15</p>
+                <p>Puente de gluteo: 3x15</p>
+                 <p>Peso muerto con mancuernas ligeras: 3x12</p>
+                  <p>Abduccion de cadera con banda: 3x20</p>
+
+              <li>DIA 5: Cardio suave</li>
+                 <p>Caminata rapida o bici estatica: 30-40 min a ritmo cardiaco</p>
+
+                 <li>DIA 6 -7: Descanso activo</li>
+                  <p>Yoga, movilidad, caminata ligera 20-30 min.</p>
+
+            </ul>
+          </li>
+          <li><strong>Martes - Tren Inferior:</strong>
+            <ul>
+              <li>Sentadillas sumo – 4 series de 15</li>
+              <li>Zancadas laterales – 3 series de 12 cada lado</li>
+              <li>Puente de glúteos – 4 series de 18</li>
+              <li>Elevación lateral de piernas – 3 series de 15</li>
+            </ul>
+          </li>
+          <li><strong>Miércoles - Cardio + Core:</strong>
+            <ul>
+              <li>Caminata rápida – 30 minutos</li>
+              <li>Plancha – 3 series de 40 segundos</li>
+              <li>Crunches bicicleta – 3 series de 25</li>
+              <li>Elevación de piernas – 3 series de 15</li>
+            </ul>
+          </li>
+          <li><strong>Jueves - Tren Superior:</strong>
+            <ul>
+              <li>Flexiones en rodillas – 3 series de 12</li>
+              <li>Flexiones pike – 3 series de 8</li>
+              <li>Plancha lateral – 3 series de 30s cada lado</li>
+              <li>Estiramientos – 15 minutos</li>
+            </ul>
+          </li>
+          <li><strong>Viernes - Circuito Quemagrasa:</strong>
+            <ul>
+              <li>Cada ejercicio 45 segundos, descanso 15 segundos</li>
+              <li>4 rondas completas del circuito</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>🥗 Nutrición para Ella</h3>
+        <ul>
+          <li>Déficit calórico moderado para proteger hormonas</li>
+          <li>Hierro: carnes rojas, espinacas, lentejas</li>
+          <li>Calcio: lácteos, brócoli, almendras</li>
+          <li>Té verde para acelerar metabolismo</li>
+          <li>Proteína en cada comida para mantener masa muscular</li>
+        </ul>
+
+        <h3>🌸 Tips Especiales para Ti</h3>
+        <ul>
+          <li>Durante la menstruación: ejercicios más suaves</li>
+          <li>En la ovulación: aprovecha para entrenamientos intensos</li>
+          <li>No te obsesiones con la báscula, mide contornos</li>
+          <li>Duerme 7-8 horas para regular hormonas</li>
+        </ul>
+
+        <a href="https://www.youtube.com/watch?v=gC_L9qAHVJ8" target="_blank" class="video-link">
+          Rutina HIIT Especial para Mujeres
+        </a>
+      </div>
+
+      <!-- Mujer - Ganar Masa -->
+      <div class="bloque-entrenamiento oculto" id="mujer-ganar masa muscular">
+        <h2>💪 Plan CURVAS DEFINIDAS para Mujeres</h2>
+
+        <h3>🎯 Tu Objetivo</h3>
+        <p>¡Fantástica elección! Vas a construir un cuerpo fuerte, definido y con curvas naturales. Este plan desmitifica el miedo a "ponerse muy grande" y se enfoca en crear un físico femenino, atlético y poderoso.</p>
+
+        <h3>👸 Principios para Ganar Músculo Femenino</h3>
+        <ul>
+          <li>No te harás "masculina" - ¡eso es un mito!</li>
+          <li>Énfasis especial en glúteos y piernas</li>
+          <li>Trabajo de fuerza para acelerar tu metabolismo</li>
+          <li>Progresión constante para resultados visibles</li>
+        </ul>
+
+        <h3>🏋️‍♀️ Tu Rutina de Construcción</h3>
+        <ul>
+          <li><strong>Lunes - Glúteos Poderosos:</strong>
+            <ul>
+              <li>Sentadillas profundas – 4 series de 12</li>
+              <li>Zancadas caminando – 4 series de 10 cada pierna</li>
+              <li>Puente de glúteos (con peso) – 4 series de 15</li>
+              <li>Sentadilla sumo – 3 series de 12</li>
+              <li>Elevación lateral de piernas – 3 series de 15</li>
+            </ul>
+          </li>
+          <li><strong>Martes - Tren Superior Fuerte:</strong>
+            <ul>
+              <li>Flexiones (progresión) – 4 series de 10-12</li>
+              <li>Flexiones pike – 3 series de 8</li>
+              <li>Fondos en silla – 3 series de 12</li>
+              <li>Flexiones diamante – 3 series de 8</li>
+              <li>Plancha a flexión – 3 series de 10</li>
+            </ul>
+          </li>
+          <li><strong>Miércoles - Core de Acero:</strong>
+            <ul>
+              <li>Plancha – 4 series de 50 segundos</li>
+              <li>Plancha lateral – 3 series de 40s cada lado</li>
+              <li>Crunches con piernas elevadas – 4 series de 20</li>
+              <li>Plancha con toques – 3 series de 30s</li>
+              <li>Dead bug – 3 series de 12 cada lado</li>
+            </ul>
+          </li>
+          <li><strong>Jueves - Glúteos Intensivo:</strong>
+            <ul>
+              <li>Hip thrust (sin peso) – 4 series de 20</li>
+              <li>Sentadilla búlgara – 3 series de 12 cada pierna</li>
+              <li>Peso muerto rumano (con mochila) – 4 series de 15</li>
+              <li>Caminata lateral en cuclillas – 3 series de 15</li>
+              <li>Patadas de glúteo – 3 series de 15 cada pierna</li>
+            </ul>
+          </li>
+          <li><strong>Viernes - Circuito de Fuerza:</strong>
+            <ul>
+              <li>Burpees – 4 series de 12</li>
+              <li>Sentadillas con salto – 3 series de 15</li>
+              <li>Flexiones explosivas – 3 series de 8</li>
+              <li>Mountain climbers – 4 series de 40s</li>
+              <li>Plancha con salto – 3 series de 10</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>🍽️ Alimentación para Construir Curvas</h3>
+        <ul>
+          <li>Superávit calórico ligero (200-400 calorías extra)</li>
+          <li>1.6-2.2g de proteína por kg de peso corporal</li>
+          <li>Carbohidratos para energía y crecimiento</li>
+          <li>Grasas saludables para producción hormonal</li>
+          <li>Come cada 3-4 horas para mantener el anabolismo</li>
+        </ul>
+
+        <h3>✨ Mitos Derribados</h3>
+        <ul>
+          <li>❌ "Me haré muy grande" - FALSO</li>
+          <li>❌ "Solo cardio es suficiente" - FALSO</li>
+          <li>✅ El músculo te dará curvas definidas</li>
+          <li>✅ Serás más fuerte y confiada</li>
+        </ul>
+
+        <a href="https://www.youtube.com/watch?v=2lTSwqBdMlE" target="_blank" class="video-link">
+          Rutina de Fuerza para Mujeres
+        </a>
+      </div>
+
+      <!-- Mujer - Mantenerse en Forma -->
+      <div class="bloque-entrenamiento oculto" id="mujer-mantenerse en forma">
+        <h2>🌸 Plan BIENESTAR para Mujeres</h2>
+
+        <h3>🎯 Tu Enfoque</h3>
+        <p>¡Excelente decisión! Este plan está diseñado para mantener tu salud, energía y bienestar general. Perfecto para una mujer que quiere sentirse bien, fuerte y en armonía con su cuerpo.</p>
+
+        <h3>🌺 Principios del Bienestar Femenino</h3>
+        <ul>
+          <li>Flexibilidad y adaptabilidad a tu rutina</li>
+          <li>Ejercicios que mejoran postura y flexibilidad</li>
+          <li>Enfoque en el bienestar mental y físico</li>
+          <li>Actividades que realmente disfrutes</li>
+        </ul>
+
+        <h3>🧘‍♀️ Tu Rutina de Bienestar</h3>
+        <ul>
+          <li><strong>Lunes - Cardio Suave + Flexibilidad:</strong>
+            <ul>
+              <li>Caminata energética – 25 minutos</li>
+              <li>Estiramientos dinámicos – 10 minutos</li>
+              <li>Yoga flow básico – 15 minutos</li>
+              <li>Respiración consciente – 5 minutos</li>
+            </ul>
+          </li>
+          <li><strong>Miércoles - Tonificación Suave:</strong>
+            <ul>
+              <li>Sentadillas (ritmo moderado) – 3 series de 12</li>
+              <li>Flexiones en rodillas – 3 series de 10</li>
+              <li>Plancha – 3 series de 30 segundos</li>
+              <li>Puente de glúteos – 3 series de 15</li>
+            </ul>
+          </li>
+          <li><strong>Viernes - Actividad Recreativa:</strong>
+            <ul>
+              <li>Baile libre – 20-30 minutos</li>
+              <li>Natación (si es posible) – 20 minutos</li>
+              <li>Deportes casuales</li>
+              <li>Caminata en la naturaleza</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>🍎 Alimentación Equilibrada</h3>
+        <ul>
+          <li>Enfoque en alimentos naturales y nutritivos</li>
+          <li>Flexibilidad para ocasiones especiales</li>
+          <li>Hidratación constante</li>
+          <li>Escucha a tu cuerpo y sus necesidades</li>
+        </ul>
+
+        <h3>💆‍♀️ Consejos de Bienestar</h3>
+        <ul>
+          <li>Prioriza el sueño de calidad</li>
+          <li>Incluye técnicas de relajación</li>
+          <li>Mantén conexiones sociales activas</li>
+          <li>Celebra pequeños logros diarios</li>
+        </ul>
+
+        <a href="https://www.youtube.com/watch?v=yoga_wellness" target="_blank" class="video-link">
+          Rutina de Yoga y Bienestar
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Botón de regreso -->
+  <button class="btn-regreso" id="btnRegreso" onclick="regresarFormulario()">
+    ↩️
+  </button>
+   <script src="script.js"></script>
+</body>
+</html>
+   
